@@ -20,7 +20,7 @@
             background-color: var(--bg-body);
             color: var(--text-main);
             margin: 0;
-            padding: 10px 20px;
+            padding: 10px 10px;
             display: flex;
             justify-content: center;
             align-items: center;
