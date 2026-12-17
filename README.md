@@ -16,16 +16,15 @@
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
             background-color: var(--bg-body);
             color: var(--text-main);
             margin: 0;
-            padding: 5px 10px;
+            padding: 5px;
             display: flex;
             justify-content: center;
             align-items: flex-start;
             min-height: auto;
-            box-sizing: border-box;
         }
 
         .dsden-pas-module {
